@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Requests - Songboard{% endblock %}
+{% block content %}
+<div class="glass-card">
+  <div class="card-header">
+    <h1 class="card-title">Request list</h1>
+    <span class="badge-live"><span class="pulse-dot"></span> Live</span>
+  </div>
+  <div class="table-wrap" data-song-list data-poll-url="{% url 'song_list_partial' %}">
+    <table class="wishlist-table">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Title</th>
+          <th>Artist</th>
+        </tr>
+      </thead>
+      <tbody id="song-table-body"></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
